@@ -1,0 +1,6 @@
+{
+  "name": "AeroLink",
+  "description": "Dark-mode landscape WebSocket flight controller for 4-motor ESP32 Wi-Fi mini drones with dual multi-touch joysticks, sticky throttle, trims, gyro calibration, and emergency stop fail-safe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
